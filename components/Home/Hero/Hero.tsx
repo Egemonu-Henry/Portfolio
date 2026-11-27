@@ -11,7 +11,7 @@ const Hero = () => {
         
         <div className='relative z-10 flex flex-col items-center'>
             <Image 
-            src="/Image/me1.png" alt='hero-image' 
+            src="/image/me1.png" alt='hero-image' 
             width={250} 
             height={250} 
             className='rounded-full border-5 border-[#0c0c48aa] ' 
